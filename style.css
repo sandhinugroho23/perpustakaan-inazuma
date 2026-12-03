@@ -1,0 +1,274 @@
+/* PENGATURAN DASAR & HEADER */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F2F7FF; 
+    margin: 0;
+    padding: 0;
+    color: #1A2138;
+    line-height: 1.6;
+}
+#header-utama {
+    background: linear-gradient(135deg, #161F48, #2541B2); 
+    color: white;
+    text-align: center; 
+    padding: 35px 20px;
+    border-bottom: 4px solid #D4AF37; 
+    position: relative; 
+}
+
+#header-utama h1 {
+    color: white;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+#header-utama p {
+    color: #CAF0F8; 
+    margin-top: 8px;
+}
+
+/* KODE TAMBAHAN UNTUK LOGO */
+.logo-container {
+    position: absolute; 
+    top: 20px;  /* Jarak logo dari ujung atas header */
+    left: 20px; /* Jarak logo dari ujung kiri header */
+    z-index: 10; /* Memastikan logo selalu berada di posisi paling depan/atas */
+}
+
+.logo-bulat {
+    width: 85px;         
+    height: 85px;        
+    border-radius: 50%;  
+    object-fit: cover;   
+    border: 3px solid #FFF; 
+}
+
+/* PENGATURAN LOGO */
+.logo-container {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.logo-web {
+    height: 60px;
+    width: auto;
+}
+
+/* MENU NAVIGASI ATAS */
+nav {
+    background-color: #161F48;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+nav ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+nav ul li a:hover,
+nav ul li a.aktif {
+    background-color: #00B4D8; 
+    color: #161F48;
+}
+
+/* KONTEN UTAMA & KARTU ITEM */
+main {
+    padding: 25px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.kartu-item {
+    background-color: white;
+    border: 1px solid #d0e1f9;
+    border-top: 4px solid #2541B2;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(22, 31, 72, 0.06);
+}
+.kartu-item h2 {
+    color: #161F48;
+    margin-top: 0;
+    border-bottom: 2px solid #F2F7FF;
+    padding-bottom: 10px;
+}
+
+hr {
+    display: none;
+}
+
+/* VARIASI MENU TOMBOL */
+.tombol-kecil {
+    background-color: #F2F7FF;
+    color: #2541B2;
+    border: 1px solid #00B4D8;
+    padding: 6px 14px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 20px;
+    margin: 4px 2px;
+    transition: 0.2s;
+}
+
+.tombol-kecil:hover {
+    background-color: #2541B2;
+    color: white;
+}
+/* TOMBOL SOSIAL MEDIA PUSTAKAWAN */
+.kontak-sosmed {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px; 
+    flex-wrap: wrap;
+}
+
+.tombol-sosmed {
+    background-color: #F2F7FF;
+    color: #2541B2;
+    border: 1px solid #00B4D8;
+    padding: 8px 16px;
+    text-decoration: none; 
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ikon-sosmed {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+.tombol-sosmed:hover {
+    background-color: #2541B2;
+    color: white;
+    border-color: #2541B2;
+}
+
+/* BANNER UTAMA */
+.banner {
+    background: linear-gradient(135deg, #161F48, #2541B2, #00B4D8);
+    color: white;
+    text-align: center;
+    padding: 45px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 2px solid #D4AF37;
+    box-shadow: 0 5px 15px rgba(22, 31, 72, 0.15);
+}
+
+.banner h2 {
+    margin-top: 0;
+    font-size: 26px;
+}
+
+/* KOTAK INFORMASI  */
+.baris-kotak {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.kotak-info {
+    flex: 1;
+    min-width: 250px;
+    background-color: #F2F7FF;
+    border: 1px solid #d0e1f9;
+    border-left: 5px solid #00B4D8;
+    padding: 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.kotak-info:hover {
+    border-left-color: #D4AF37;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.kotak-info h3 {
+    margin-top: 0;
+    color: #161F48;
+    font-size: 18px;
+}
+
+/* PROFIL PUSTAKAWAN */
+.kotak-divisi {
+    background-color: #2541B2;
+    color: white;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 8px;
+    border: 2px solid #00B4D8;
+    display: inline-block;
+}
+.profil-box {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.foto-profil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 4px solid #D4AF37;
+    box-shadow: 0 4px 10px rgba(0, 180, 216, 0.3);
+}
+
+/* TABEL */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #d0e1f9;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #161F48;
+    color: white;
+    border-bottom: 3px solid #D4AF37;
+}
+
+tr:nth-child(even) {
+    background-color: #F2F7FF;
+}
+
+tr:hover {
+    background-color: #e2eeff;
+}
+
+/* FOOTER */
+footer {
+    background-color: #161F48;
+    color: #CAF0F8;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+    border-top: 4px solid #D4AF37;
+}
